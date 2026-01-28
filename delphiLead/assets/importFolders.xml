@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><!-- Yellowfin export file --><!-- Generated at 2017-11-29 15:08 CAT (+0200) --><data>
+  <info>
+    <exportversion>4</exportversion>
+    <exportsubversion>44</exportsubversion>
+    <appversion>7.3</appversion>
+    <buildversion>20170606</buildversion>
+    <exportdate>2017-11-29 15:08 CAT (+0200)</exportdate>
+  </info>
+  <category>
+    <id>70062</id>
+    <categoryCode>EVALUATION</categoryCode>
+    <shortDescription>Evaluation</shortDescription>
+    <sortOrder>0</sortOrder>
+    <categoryUUID>f54bcea7-d02d-4104-9cb3-ac4c8c3812b2</categoryUUID>
+  </category>
+  <subCategory>
+    <id>70063</id>
+    <shortDescription>Content</shortDescription>
+    <longDescription/>
+    <parentDescription>Evaluation</parentDescription>
+    <parentId>70062</parentId>
+    <defaultDraft>false</defaultDraft>
+    <viewDefault>false</viewDefault>
+    <sortOrder>0</sortOrder>
+    <approvalFlag>false</approvalFlag>
+    <versionHistoryRequiredFlag>true</versionHistoryRequiredFlag>
+    <maxSize>1024000</maxSize>
+    <maxDisplayCount>20</maxDisplayCount>
+    <deletePeriodUnitCode>YEAR</deletePeriodUnitCode>
+    <deletePeriodUnit>5</deletePeriodUnit>
+    <loginAccessCode>LOGIN</loginAccessCode>
+    <categoryUUID>a1f74732-ad87-4a80-8435-dbcb1250395b</categoryUUID>
+  </subCategory>
+</data>
